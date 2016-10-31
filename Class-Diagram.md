@@ -1,1 +1,1 @@
-![](SportsClub/wiki/Class Diagram.png)
+[[SportsClub/wiki/Class Diagram.png]]
