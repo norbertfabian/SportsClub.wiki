@@ -1,1 +1,1 @@
-![](https://www.lucidchart.com/publicSegments/view/afc9c3a7-f9c6-42e8-a259-55352d6e12f2/image.jpeg)
+![](SportsClub/wiki/Class Diagram.png)
