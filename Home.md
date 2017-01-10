@@ -13,3 +13,6 @@ _Think of a sports club for a team sport (football, ice hockey etc.). Create a s
 
 Notes:
 * **User.java**: _regarding milestone 1, this entity is neither necessary nor requested, is placed here merely for future purposes, e.g. authentication of users, and is created now, because we want to make sure, the overall design makes sense from the utter beginning._
+
+Slides: 
+https://docs.google.com/presentation/d/15EWiAyf507DlhvB0Vj6cIi4-uEF1HC6Amg9yqbX9_ok/edit?usp=sharing
